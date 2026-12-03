@@ -7,6 +7,21 @@ Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-03
+
+### Added
+
+- iOS: support for Google App campaigns through Google's on-device conversion
+  measurement (ODM).
+- iOS: more accurate install attribution from web links. Attribution matching
+  now uses additional device signals. No setup or code changes are needed.
+
+### Changed
+
+- iOS: `appstack_match_status` is `matched`, not `organic`, for installs
+  attributed to a Google ad.
+- Pinned the Appstack iOS SDK to `4.10.0`. No C# API change is required.
+
 ## [1.7.0] - 2026-11-20
 
 ### Added
