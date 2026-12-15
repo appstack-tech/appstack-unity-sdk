@@ -7,6 +7,17 @@ Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Android: support for Google App campaigns.
+
+### Changed
+
+- Android: `appstack_match_status` is `matched`, not `organic`, for installs
+  attributed without an Appstack link, such as a Google ad or a Meta install
+  referrer.
+- Pinned the Appstack Android SDK to `1.13.0`. No C# API change is required.
+
 ## [1.8.0] - 2026-12-03
 
 ### Added

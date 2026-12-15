@@ -33,7 +33,7 @@ repositories {
 }
 
 dependencies {
-    implementation "tech.appstack.android-sdk:appstack-android-sdk:1.12.0"
+    implementation "tech.appstack.android-sdk:appstack-android-sdk:1.13.0"
 }
 ```
 
