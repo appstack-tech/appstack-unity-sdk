@@ -7,6 +7,18 @@ Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [1.9.1] - 2026-12-21
+
+### Changed
+
+- Android: `Configure()` does less work on the main thread at app launch.
+- Pinned the Appstack Android SDK to `1.13.1`. No C# API change is required.
+
+### Fixed
+
+- Android: fixed ANRs caused by reading the Play Store install referrer on the
+  main thread.
+
 ## [1.9.0] - 2026-12-15
 
 ### Added
